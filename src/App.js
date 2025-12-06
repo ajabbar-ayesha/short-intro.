@@ -1,16 +1,15 @@
-import React from "react";
-import "./App.css";
 function App() {
-  const handleClick = ()=> {
-    alert ("HELLO FROM REACT ..");
-  };
+  // Your info
+  const name = "ayesha";
+  const age = 15;
+  const intro = "I love Web Development!";
 
-
-  return(
-    <div className="container" >
-      <button className="btn" onClick={handleClick}>
-        Click Me
-      </button>
+  return (
+    <div>
+      <h1>About Me</h1>
+      <p>My name is {name}.</p>
+      <p>I am {age} years old.</p>
+      <p>{intro}</p>
     </div>
   );
 }
