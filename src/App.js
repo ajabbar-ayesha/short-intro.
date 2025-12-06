@@ -1,22 +1,16 @@
 import React from "react";
-import Intro from "./Intro";
-
+import "./App.css";
 function App() {
-  return (
-    <div
-      style={{
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "center",
-        height: "100vh",
-        background: "#f0f19dff",
-        color: "black",
-        fontFamily:"-apple-system",
-        fontSize:"40px",
-      }
-    }
-    >
-      <Intro />
+  const handleClick = ()=> {
+    alert ("HELLO FROM REACT ..");
+  };
+
+
+  return(
+    <div className="container" >
+      <button className="btn" onClick={handleClick}>
+        Click Me
+      </button>
     </div>
   );
 }
